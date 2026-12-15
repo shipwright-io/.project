@@ -9,7 +9,7 @@ slug: "shipwright"
 name: "Shipwright"
 description: "Community documentation for Shipwright"
 type: "project"
-project_lead: "qu1queee" # TODO: AUTO-DETECTED — please verify
+project_lead: "SaschaSchwarze0" # TODO: AUTO-DETECTED — please verify
 slack_channels: # TODO: AUTO-DETECTED — please verify the channel(s) below
   - name: "#shipwright"
     primary: true
